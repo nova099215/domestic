@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "scrims": {
+    "1549839545573445774": {
+      "name": "WG",
+      "slots": 12,
+      "assigned_role_id": 1555301449003565156,
+      "configured": [
+        "assigned_role_id",
+        "slots",
+        "name",
+        "lobby_number",
+        "open_time",
+        "auto_reg_off_time",
+        "registration_channel_id",
+        "slotlist_channel_id"
+      ],
+      "lobby_number": 1,
+      "open_time": "4:10 AM",
+      "auto_reg_off_time": "4:30 AM",
+      "groups": [
+        {
+          "group_number": 1,
+          "time": "3:00 PM",
+          "slots": 12,
+          "matches": 2
+        }
+      ],
+      "registration_channel_id": 1549849431569072159,
+      "slotlist_channel_id": 1549851133114196028,
+      "idp_admin_role_id": 1556422950822084690,
+      "setup_complete": true,
+      "is_open": true,
+      "teams": [],
+      "registration_message_id": 1556433533441020016,
+      "slotlist_message_ids": [
+        1556433535517200466
+      ],
+      "additional_lobbies": {
+        "2": {
+          "name": "Wait",
+          "slots": 12,
+          "assigned_role_id": 1555301449003565156,
+          "configured": [
+            "assigned_role_id",
+            "slots",
+            "name",
+            "lobby_number",
+            "open_time",
+            "registration_channel_id",
+            "slotlist_channel_id"
+          ],
+          "lobby_number": 2,
+          "open_time": "4:20 AM",
+          "registration_channel_id": 1549848203292180591,
+          "slotlist_channel_id": 1555559426121801939,
+          "groups": [
+            {
+              "group_number": 1,
+              "time": "6:00 PM",
+              "slots": 12,
+              "matches": 2
+            },
+            {
+              "group_number": 2,
+              "time": "4:30 PM",
+              "slots": 12,
+              "matches": 2
+            }
+          ],
+          "idp_admin_role_id": 1556422950822084690,
+          "setup_complete": true,
+          "is_open": true,
+          "teams": [
+            {
+              "id": "19f6858b4ebd426080e36e4d402974a2",
+              "captain_id": 1554497522586886276,
+              "team_name": "Team code",
+              "member_ids": [
+                1554497522586886276,
+                1549836852595392668,
+                1547900725697187980,
+                1551183640166404146
+              ],
+              "teammate_igns": "",
+              "email": "",
+              "lobby_number": 2,
+              "group_number": 1
+            }
+          ],
+          "registration_message_id": 1556437019519881308,
+          "slotlist_message_ids": [
+            1556437021927669847,
+            1556438884773142571
+          ]
+        }
+      },
+      "scrim_ban_channel_id": 1556437766349529149,
+      "registration_bans": [
+        {
+          "user_id": 1554497522586886276,
+          "moderator_id": 1549836852595392668,
+          "reason": "slot waste",
+          "issued_at": "2026-10-04T22:48:01.380238+00:00",
+          "expires_at": "2026-10-07T22:48:01.380238+00:00",
+          "lobby_number": 2,
+          "group_number": 1
+        }
+      ]
+    }
+  }
+}

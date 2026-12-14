@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "tournaments": {
+    "1554845840843997194": {
+      "name": "Tournament",
+      "category_id": 1556022173112606891,
+      "registration_channel_id": 1556022175750820000,
+      "confirm_channel_id": 1556022177835253962,
+      "results_channel_id": 1556022187260121309,
+      "slots": 16,
+      "assigned_role_id": null,
+      "configured": [],
+      "setup_complete": false,
+      "is_open": true,
+      "teams": []
+    },
+    "1555938045654737028": {
+      "name": "Gully war",
+      "slots": 2,
+      "assigned_role_id": 1555976788247842896,
+      "configured": [
+        "assigned_role_id",
+        "name",
+        "slots"
+      ],
+      "category_id": 1556255817957646428,
+      "registration_channel_id": 1556255821120274433,
+      "confirm_channel_id": 1556255824039641198,
+      "setup_complete": true,
+      "is_open": true,
+      "teams": [],
+      "registration_message_id": 1556255831413227534
+    }
+  }
+}
